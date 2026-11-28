@@ -1,7 +1,7 @@
 # Practice Rack
 
 [![Community Edition: Free](https://img.shields.io/badge/Community_Edition-Free-16a34a?style=for-the-badge)](https://hannes-software.com/practice-rack/download/)
-[![Windows](https://img.shields.io/badge/Windows-Desktop-2563eb?style=flat-square&logo=windows)](https://hannes-software.com/practice-rack/download/) [![Linux](https://img.shields.io/badge/Linux-Desktop-f59e0b?style=flat-square&logo=linux)](https://hannes-software.com/practice-rack/download/) [![Local first](https://img.shields.io/badge/Workflow-Local--first-7c3aed?style=flat-square)](https://hannes-software.com/practice-rack/)
+[![Linux](https://img.shields.io/badge/Linux-Desktop-f59e0b?style=flat-square&logo=linux)](https://hannes-software.com/practice-rack/download/) [![Windows](https://img.shields.io/badge/Windows-Desktop-2563eb?style=flat-square&logo=windows)](https://hannes-software.com/practice-rack/download/) [![macOS](https://img.shields.io/badge/macOS-Desktop-64748b?style=flat-square&logo=apple)](https://hannes-software.com/practice-rack/download/) [![Local first](https://img.shields.io/badge/Workflow-Local--first-7c3aed?style=flat-square)](https://hannes-software.com/practice-rack/)
 
 > Build an inspectable low-latency guitar signal chain, then tune, loop, record, and review the take in one desktop rack.
 
@@ -13,14 +13,15 @@ Practice Rack combines real-time audio input, deterministic drive and effects DS
 
 [Download Community Edition](https://hannes-software.com/practice-rack/download/) · [Product guide](https://hannes-software.com/practice-rack/) · [Help](https://hannes-software.com/practice-rack/help/) · [Report a bug](https://github.com/hannes-wan/practice-rack-official/issues/new?template=bug_report.yml)
 
-## Download Practice Rack 0.1.10
+## Download Practice Rack 0.1.12
 
 | Platform | Package | Use it when |
 | --- | --- | --- |
-| Linux x64 (APPIMAGE) | [practice-rack-0.1.10-linux-x64.AppImage](https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.10/practice-rack-0.1.10-linux-x64.AppImage) | Portable Linux desktop package |
-| Linux x64 (DEB) | [practice-rack-0.1.10-linux-x64.deb](https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.10/practice-rack-0.1.10-linux-x64.deb) | Debian, Ubuntu, Mint, and compatible systems |
-| Linux x64 (RPM) | [practice-rack-0.1.10-linux-x64.rpm](https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.10/practice-rack-0.1.10-linux-x64.rpm) | Fedora, RHEL, openSUSE, and compatible systems |
-| Windows x64 | [practice-rack-0.1.10-windows-x64-setup.exe](https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.10/practice-rack-0.1.10-windows-x64-setup.exe) | Guided Windows installer |
+| Linux x64 (APPIMAGE) | [practice-rack-0.1.12-linux-x64.AppImage](https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.12/practice-rack-0.1.12-linux-x64.AppImage) | Portable Linux desktop package |
+| Linux x64 (DEB) | [practice-rack-0.1.12-linux-x64.deb](https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.12/practice-rack-0.1.12-linux-x64.deb) | Debian, Ubuntu, Mint, and compatible systems |
+| Linux x64 (RPM) | [practice-rack-0.1.12-linux-x64.rpm](https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.12/practice-rack-0.1.12-linux-x64.rpm) | Fedora, RHEL, openSUSE, and compatible systems |
+| macOS universal | [practice-rack-0.1.12-macos-universal.dmg](https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.12/practice-rack-0.1.12-macos-universal.dmg) | macOS disk image |
+| Windows x64 | [practice-rack-0.1.12-windows-x64-setup.exe](https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.12/practice-rack-0.1.12-windows-x64-setup.exe) | Guided Windows installer |
 
 Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/practice-rack/download/).
 
@@ -28,6 +29,7 @@ Checksums, installation notes, and the complete platform matrix live on the [off
 
 - **Windows:** Windows 10 or Windows 11 on x64.
 - **Linux:** a mainstream x64 distribution with glibc 2.35 or newer, such as Ubuntu 22.04+, Debian 12+, Fedora, or openSUSE (AppImage, DEB, and RPM packages).
+- **macOS:** a current 64-bit macOS release.
 - **Disk space:** a few hundred megabytes free for the application and its bundled resources.
 
 ## Why Practice Rack exists
@@ -116,9 +118,9 @@ Practice Rack is a desktop workflow. Your working files stay on the machine unle
 
 ## Documentation
 
-- [Effects reference](https://hannes-software.com/practice-rack/help/effects-reference/)
-- [Using the looper](https://hannes-software.com/practice-rack/help/looper/)
-- [Practice Rack Quickstart](https://hannes-software.com/practice-rack/help/quickstart/)
+- [Practice Rack Effects Reference](https://hannes-software.com/practice-rack/help/effects-reference/)
+- [Practice Rack Looper Workflow](https://hannes-software.com/practice-rack/help/looper/)
+- [Practice Rack Audio Setup Quickstart](https://hannes-software.com/practice-rack/help/quickstart/)
 
 ## Frequently asked questions
 
