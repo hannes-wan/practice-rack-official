@@ -1,66 +1,158 @@
 # Practice Rack
 
-[![Community Edition: Free](https://img.shields.io/badge/Community_Edition-Free-16a34a?style=for-the-badge)](https://hannes-software.com/practice-rack/download/) [![Latest Release](https://img.shields.io/badge/Release-v0.1.12-0f766e?style=for-the-badge)](https://hannes-software.com/practice-rack/download/)
-[![Windows](https://img.shields.io/badge/Windows-x64-2563eb?style=flat-square&logo=windows)](https://hannes-software.com/practice-rack/download/) [![macOS](https://img.shields.io/badge/macOS-Universal-64748b?style=flat-square&logo=apple)](https://hannes-software.com/practice-rack/download/) [![Linux](https://img.shields.io/badge/Linux-AppImage_%7C_DEB_%7C_RPM-f59e0b?style=flat-square&logo=linux)](https://hannes-software.com/practice-rack/download/)
+[![Community Edition: Free](https://img.shields.io/badge/Community_Edition-Free-16a34a?style=for-the-badge)](https://hannes-software.com/practice-rack/download/)
+[![Linux](https://img.shields.io/badge/Linux-Desktop-f59e0b?style=flat-square&logo=linux)](https://hannes-software.com/practice-rack/download/) [![Windows](https://img.shields.io/badge/Windows-Desktop-2563eb?style=flat-square&logo=windows)](https://hannes-software.com/practice-rack/download/) [![Local first](https://img.shields.io/badge/Workflow-Local--first-7c3aed?style=flat-square)](https://hannes-software.com/practice-rack/)
 
-> **Plug in and play: standalone desktop guitar amp, cabinet IR loader, 16-module effects rack, tuner, looper, and WAV recorder — no DAW required.**
+> Build an inspectable low-latency guitar signal chain, then tune, loop, record, and review the take in one desktop rack.
 
-[Download Free Community Edition](https://hannes-software.com/practice-rack/download/?utm_source=github&utm_medium=readme&utm_campaign=github-profile-20261130&utm_content=practice-rack) · [Hear Standalone Guitar Amp & IR Rack Demo](https://hannes-software.com/watch/practice-rack/?utm_source=github&utm_medium=readme&utm_campaign=github-profile-20261130&utm_content=practice-rack) · [Product Overview](https://hannes-software.com/practice-rack/?utm_source=github&utm_medium=readme&utm_campaign=github-profile-20261130&utm_content=practice-rack) · [Help & Docs](https://hannes-software.com/practice-rack/help/) · [Report an Issue](https://github.com/hannes-wan/practice-rack-official/issues/new?template=bug_report.yml)
+Free Community Edition standalone amp sim and guitar effects rack with a local signal chain, cabinet IR, tuner, looper, recorder, and reusable presets.
 
-[![Practice Rack desktop interface](https://hannes-software.com/assets/practice-rack/screenshots/fader-boost-fdfe1fdd04.webp)](https://hannes-software.com/watch/practice-rack/?utm_source=github&utm_medium=readme&utm_campaign=github-profile-20261130&utm_content=practice-rack)
-*Motorized console fader — [watch the interactive walkthrough](https://hannes-software.com/watch/practice-rack/?utm_source=github&utm_medium=readme&utm_campaign=github-profile-20261130&utm_content=practice-rack).*
+Practice Rack combines real-time audio input, deterministic drive and effects DSP, cabinet impulse-response convolution, modulation and time effects, a tuner, a looper, and WAV take recording in one desktop rack.
 
-## Who It's For & What Problem It Solves
+**Practice Rack Community Edition is free to download and use.** All 16 guitar effects, built-in Cabinet IR models, phrase looper, WAV recorder, FFT chromatic tuner, and manual/tap tempo — free forever with no trial timer.
 
-**Built for:** Guitarists and bassists who want to plug into their audio interface and practice immediately without loading a full DAW project or paying for per-amp subscriptions.
+[Download Community Edition](https://hannes-software.com/practice-rack/download/) · [Product guide](https://hannes-software.com/practice-rack/) · [Help](https://hannes-software.com/practice-rack/help/) · [Report a bug](https://github.com/hannes-wan/practice-rack-official/issues/new?template=bug_report.yml)
 
-Opening a DAW, routing tracks, loading amp plugins, adding a separate looper, and opening a tuner turns a 15-minute guitar practice into a setup chore.
+## Download Practice Rack 0.1.13
 
-## Key Capabilities & Differentiators
-
-- **Complete 16-module desktop signal chain:** Reorder and bypass Noise Gate, dynamics, boost, pitch, deterministic overdrive/amp circuits, Neural Amp, Cabinet IR convolution, modulation, delay, and reverb in one clear window.
-- **Built-in daily practice tools:** Switch between the precision tuner, overdub looper, tap/manual tempo, and WAV take recorder without leaving the rack.
-- **36 ready-to-play factory rigs:** Audition clean, edge-of-breakup, crunch, high-gain, and ambient guitar tones immediately on launch.
-
-## Inside the Workspace
-
-![Neural amp capture](https://hannes-software.com/assets/practice-rack/screenshots/neural-amp-c85e6beb1d.webp)
-*Neural amp capture*
-
-![Real cabinets, in a file](https://hannes-software.com/assets/practice-rack/screenshots/cabinet-ir-44904f58e1.webp)
-*Real cabinets, in a file*
-
-## Download Practice Rack 0.1.12
-
-| Platform | Package | Best for |
+| Platform | Package | Use it when |
 | --- | --- | --- |
-| Windows x64 | [practice-rack-0.1.12-windows-x64-setup.exe](https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.12/practice-rack-0.1.12-windows-x64-setup.exe) | Guided Windows installer |
-| macOS Universal (Apple Silicon & Intel) | [practice-rack-0.1.12-macos-universal.dmg](https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.12/practice-rack-0.1.12-macos-universal.dmg) | Universal macOS disk image |
-| Linux x64 (AppImage) | [practice-rack-0.1.12-linux-x64.AppImage](https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.12/practice-rack-0.1.12-linux-x64.AppImage) | Portable single-file Linux package |
-| Linux x64 (DEB) | [practice-rack-0.1.12-linux-x64.deb](https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.12/practice-rack-0.1.12-linux-x64.deb) | Ubuntu, Debian, Linux Mint, Pop!_OS |
-| Linux x64 (RPM) | [practice-rack-0.1.12-linux-x64.rpm](https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.12/practice-rack-0.1.12-linux-x64.rpm) | Fedora, RHEL, openSUSE |
+| Linux x64 (APPIMAGE) | [practice-rack-0.1.13-linux-x64.AppImage](https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.13/practice-rack-0.1.13-linux-x64.AppImage) | Portable Linux desktop package |
+| Linux x64 (DEB) | [practice-rack-0.1.13-linux-x64.deb](https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.13/practice-rack-0.1.13-linux-x64.deb) | Debian, Ubuntu, Mint, and compatible systems |
+| Linux x64 (RPM) | [practice-rack-0.1.13-linux-x64.rpm](https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.13/practice-rack-0.1.13-linux-x64.rpm) | Fedora, RHEL, openSUSE, and compatible systems |
+| Windows x64 | [practice-rack-0.1.13-windows-x64-setup.exe](https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.13/practice-rack-0.1.13-windows-x64-setup.exe) | Guided Windows installer |
 
-Verify downloads with [SHA256SUMS](https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.12/SHA256SUMS) or browse all builds on the [official Practice Rack download page](https://hannes-software.com/practice-rack/download/).
+Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/practice-rack/download/).
 
-## System Requirements
+## System requirements
 
-- **Windows:** Windows 10 or Windows 11 (64-bit x64).
-- **macOS:** macOS 13.0 or newer (Universal binary for Apple Silicon & Intel).
-- **Linux:** 64-bit x64 distribution with glibc 2.35+ (Ubuntu 22.04+, Debian 12+, Fedora, openSUSE) via AppImage, DEB, or RPM.
+- **Windows:** Windows 10 or Windows 11 on x64.
+- **Linux:** a mainstream x64 distribution with glibc 2.35 or newer, such as Ubuntu 22.04+, Debian 12+, Fedora, or openSUSE (AppImage, DEB, and RPM packages).
+- **Disk space:** a few hundred megabytes free for the application and its bundled resources.
 
-## Free Edition & Licensing
+## Why Practice Rack exists
 
-Community Edition is free with no trial timer: all 16 effects, Neural Amp, built-in Cabinet IR models, 36 factory rigs, tuner, looper, WAV recorder, and manual/tap tempo work out of the box.
+Built for players who want one fast practice surface instead of a DAW session. The signal chain is explicit and inspectable: input conditioning, distinct deterministic drive circuits, tone shaping, cabinet convolution, modulation, delay, reverb, looping, recording, and tuning stay in the same local workflow.
 
-Optional Pro licensing unlocks saving, loading, and importing/exporting custom user rigs plus loading your own third-party WAV cabinet IR files (see [Practice Rack licensing](https://hannes-software.com/practice-rack/license/)).
+> **Edition boundary:** The technical sections below describe the complete product surface and can include optional licensed workflows. The exact free Community Edition scope is listed separately below.
 
-## Documentation & Support
+### The rack is technically focused on the whole practice loop.
 
-- **Product guide & workflow notes:** [Practice Rack Overview](https://hannes-software.com/practice-rack/)
-- **Help articles & changelog:** [Help Center](https://hannes-software.com/practice-rack/help/) · [Changelog](https://hannes-software.com/practice-rack/changelog/)
-- **Interactive demo & screenshots:** [Watch Practice Rack](https://hannes-software.com/watch/practice-rack/)
-- **Issue tracker:** [Report a bug](https://github.com/hannes-wan/practice-rack-official/issues/new?template=bug_report.yml) · [Request a feature](https://github.com/hannes-wan/practice-rack-official/issues/new?template=feature_request.yml)
+A coherent, low-friction signal path combines real DSP, visible ordering, cabinet convolution, tempo-aware effects, looping, recording, and tuning.
 
----
+### Real-time deterministic effects DSP
 
-*This repository is the official distribution, documentation, and issue tracker for **Practice Rack** by [Hannes Software](https://hannes-software.com/). Practice Rack is proprietary desktop software; installers and checksums are published here for verified downloads and community bug reporting.*
+Run noise gate, dynamics, boost, pitch, drive, excitation, equalization, modulation, delay, and reverb stages in an ordered desktop signal chain.
+
+### Cabinet impulse-response convolution
+
+Load cabinet IR material and convolve it with the processed signal so cabinet coloration belongs to the same monitored path.
+
+### Practice capture without a DAW
+
+Tune, loop, overdub, and record WAV takes from the same rack used for daily input monitoring and tone work.
+
+### A signal path you can reason about
+
+- Reorder and bypass stages without losing their settings, so gain staging and effect order remain deliberate.
+- Amp-voiced and pedal-style drive stages use distinct deterministic nonlinear circuits with explicit shaping, bias, and tone behavior.
+- The long-throw boost control is a precise desktop fader with unity reference and output metering.
+
+### Time, space, and cabinet tone stay synchronized
+
+- Cabinet IR convolution, chorus, phaser, tremolo, delay, and reverb share the monitored rack instead of living in disconnected tools.
+- Tempo-aware effects keep rhythmic practice settings attached to the same session as the input and loop.
+- Local processing keeps instrument audio in the desktop workflow.
+
+### Practice produces evidence
+
+- The tuner verifies setup before a take, the looper exposes timing against repeated material, and WAV recording makes the result reviewable.
+- A focused rack reduces setup friction enough to be opened for daily practice rather than only for production sessions.
+
+## Community Edition is genuinely useful
+
+- All 16 guitar effects & 36 factory rigs
+- Built-in Cabinet IR models
+- Looper, WAV recorder, and chromatic tuner
+- Manual/tap tempo & offline desktop monitoring
+
+Optional licensed workflows are available for people who need the expanded feature set. Licensing details belong on the website; the Community Edition remains the free way to evaluate and use the core product.
+
+## See the real desktop workflow
+
+### Cabinet IR convolution
+
+![Cabinet IR convolution — Practice Rack](https://hannes-software.com/assets/practice-rack/screenshots/cabinet-ir-44904f58e1.webp)
+
+Use a built-in cabinet response or load a WAV impulse response into the monitored chain.
+
+### Air and sparkle on top
+
+![Air and sparkle on top — Practice Rack](https://hannes-software.com/assets/practice-rack/screenshots/exciter-10fade0e72.webp)
+
+Harmonic shimmer above the fundamental so single notes cut without adding volume.
+
+### Live rack overview
+
+![Live rack overview — Practice Rack](https://hannes-software.com/assets/practice-rack/screenshots/workbench-overview-367fff57bf.webp)
+
+Input monitoring, rack state, meters, tuner, and looper controls.
+
+### Signal chain session
+
+![Signal chain session — Practice Rack](https://hannes-software.com/assets/practice-rack/screenshots/signal-chain-session-a897448e62.webp)
+
+Overdrive, delay, chorus, cabinet IR, looper, and synced tempo.
+
+### Looper and recorder
+
+![Looper and recorder — Practice Rack](https://hannes-software.com/assets/practice-rack/screenshots/looper-recorder-11cceff979.webp)
+
+Loop capture and recorder controls after committing a live practice take.
+
+## Local-first by design
+
+Practice Rack is a desktop workflow. Your working files stay on the machine unless you deliberately export or share them. The product page documents the exact capability boundary so the focused workflow can be evaluated on real evidence.
+
+## Documentation
+
+- [Practice Rack Effects Reference](https://hannes-software.com/practice-rack/help/effects-reference/)
+- [Practice Rack Looper Workflow](https://hannes-software.com/practice-rack/help/looper/)
+- [Practice Rack Audio Setup Quickstart](https://hannes-software.com/practice-rack/help/quickstart/)
+
+## Frequently asked questions
+
+> **Community scope:** Community Edition includes the complete 16-effect chain, cabinet IR, tuner, looper, recorder, and three saved preset slots; optional licensing removes the preset cap and covers the registered playback-position sync backend command, which the current UI does not invoke.
+
+<details>
+<summary><strong>Is Practice Rack a DAW or full amp simulator?</strong></summary>
+
+No. Practice Rack is a focused desktop practice rig: tuner, a 16-effect chain, looper, recorder, and presets for daily playing.
+
+</details>
+
+<details>
+<summary><strong>What do I need to plug in a guitar or bass?</strong></summary>
+
+Use a normal audio interface or input device supported by your operating system. The app is designed around local input monitoring.
+
+</details>
+
+<details>
+<summary><strong>Who uses Practice Rack?</strong></summary>
+
+Guitarists and bassists who want a focused practice rig — tuner, effects, looper, recorder — without navigating a massive plugin library or paying a monthly subscription.
+
+</details>
+
+## Community, support, and security
+
+- Bugs: [open a structured bug report](https://github.com/hannes-wan/practice-rack-official/issues/new?template=bug_report.yml)
+- Ideas: [request a focused workflow improvement](https://github.com/hannes-wan/practice-rack-official/issues/new?template=feature_request.yml)
+- Product help: [documentation and troubleshooting](https://hannes-software.com/practice-rack/help/)
+- Private support: [support@hannes-software.com](mailto:support@hannes-software.com)
+- Security reports: follow [SECURITY.md](SECURITY.md); do not post sensitive files, credentials, patient data, or private captures in public issues.
+
+## Official repository
+
+This is the official public distribution and community repository for Practice Rack: verified release links, current screenshots, documentation routes, issue intake, and security guidance. Product development happens in a private workspace; public issues here are the right place to report reproducible product behavior and request focused improvements.
