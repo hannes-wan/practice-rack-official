@@ -20,6 +20,7 @@ Practice Rack combines real-time audio input, deterministic drive and effects DS
 | Linux x64 (APPIMAGE) | [practice-rack-0.1.13-linux-x64.AppImage](https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.13/practice-rack-0.1.13-linux-x64.AppImage) | Portable Linux desktop package |
 | Linux x64 (DEB) | [practice-rack-0.1.13-linux-x64.deb](https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.13/practice-rack-0.1.13-linux-x64.deb) | Debian, Ubuntu, Mint, and compatible systems |
 | Linux x64 (RPM) | [practice-rack-0.1.13-linux-x64.rpm](https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.13/practice-rack-0.1.13-linux-x64.rpm) | Fedora, RHEL, openSUSE, and compatible systems |
+| macOS universal | [practice-rack-0.1.13-macos-universal.dmg](https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.13/practice-rack-0.1.13-macos-universal.dmg) | macOS disk image |
 | Windows x64 | [practice-rack-0.1.13-windows-x64-setup.exe](https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.13/practice-rack-0.1.13-windows-x64-setup.exe) | Guided Windows installer |
 
 Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/practice-rack/download/).
