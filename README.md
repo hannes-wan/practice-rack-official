@@ -1,17 +1,17 @@
 # Practice Rack
 
 [![Community Edition: Free](https://img.shields.io/badge/Community_Edition-Free-16a34a?style=for-the-badge)](https://hannes-software.com/practice-rack/download/)
-[![Linux](https://img.shields.io/badge/Linux-Desktop-f59e0b?style=flat-square&logo=linux)](https://hannes-software.com/practice-rack/download/) [![Windows](https://img.shields.io/badge/Windows-Desktop-2563eb?style=flat-square&logo=windows)](https://hannes-software.com/practice-rack/download/) [![Local first](https://img.shields.io/badge/Workflow-Local--first-7c3aed?style=flat-square)](https://hannes-software.com/practice-rack/)
+[![Linux](https://img.shields.io/badge/Linux-Desktop-f59e0b?style=flat-square&logo=linux)](https://hannes-software.com/practice-rack/download/) [![Windows](https://img.shields.io/badge/Windows-Desktop-2563eb?style=flat-square&logo=windows)](https://hannes-software.com/practice-rack/download/) [![macOS](https://img.shields.io/badge/macOS-Desktop-64748b?style=flat-square&logo=apple)](https://hannes-software.com/practice-rack/download/) [![Local first](https://img.shields.io/badge/Workflow-Local--first-7c3aed?style=flat-square)](https://hannes-software.com/practice-rack/)
 
-> Build an inspectable low-latency guitar signal chain, then tune, loop, record, and review the take in one desktop rack.
+> Plug in and play: desktop guitar amp, cab IR & looper—no DAW.
 
-Free Community Edition standalone amp sim and guitar effects rack with a local signal chain, cabinet IR, tuner, looper, recorder, and reusable presets.
+Free Community Edition standalone amp sim and 16-effect guitar rack for Windows, macOS, and Linux — Neural Amp, Cabinet IR loader, tuner, looper, and WAV recorder.
 
 Practice Rack combines real-time audio input, deterministic drive and effects DSP, cabinet impulse-response convolution, modulation and time effects, a tuner, a looper, and WAV take recording in one desktop rack.
 
 **Practice Rack Community Edition is free to download and use.** All 16 guitar effects, built-in Cabinet IR models, phrase looper, WAV recorder, FFT chromatic tuner, and manual/tap tempo — free forever with no trial timer.
 
-[Download Community Edition](https://hannes-software.com/practice-rack/download/) · [Product guide](https://hannes-software.com/practice-rack/) · [Help](https://hannes-software.com/practice-rack/help/) · [Report a bug](https://github.com/hannes-wan/practice-rack-official/issues/new?template=bug_report.yml)
+[Download Community Edition](https://hannes-software.com/practice-rack/download/) · [Watch demo](https://hannes-software.com/watch/practice-rack/) · [Product guide](https://hannes-software.com/practice-rack/) · [Help](https://hannes-software.com/practice-rack/help/) · [Report a bug](https://github.com/hannes-wan/practice-rack-official/issues/new?template=bug_report.yml)
 
 ## Download Practice Rack 0.1.13
 
@@ -28,6 +28,7 @@ Checksums, installation notes, and the complete platform matrix live on the [off
 
 - **Windows:** Windows 10 or Windows 11 on x64.
 - **Linux:** a mainstream x64 distribution with glibc 2.35 or newer, such as Ubuntu 22.04+, Debian 12+, Fedora, or openSUSE (AppImage, DEB, and RPM packages).
+- **macOS:** a current 64-bit macOS release.
 - **Disk space:** a few hundred megabytes free for the application and its bundled resources.
 
 ## Why Practice Rack exists
@@ -122,7 +123,7 @@ Practice Rack is a desktop workflow. Your working files stay on the machine unle
 
 ## Frequently asked questions
 
-> **Community scope:** Community Edition includes the complete 16-effect chain, cabinet IR, tuner, looper, recorder, and three saved preset slots; optional licensing removes the preset cap and covers the registered playback-position sync backend command, which the current UI does not invoke.
+> **Community scope:** Community Edition includes all 16 effects, Neural Amp, built-in Cabinet IR models, 36 factory rigs, tuner, looper, WAV recorder, and manual or tap tempo with no trial timer; optional Pro licensing unlocks saving, loading, and importing/exporting custom user rigs plus custom WAV cabinet IR loading.
 
 <details>
 <summary><strong>Is Practice Rack a DAW or full amp simulator?</strong></summary>
