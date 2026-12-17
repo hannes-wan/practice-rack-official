@@ -1,7 +1,8 @@
 **Practice Rack Community Edition is free to download and use.**
 
-Practice Rack 0.1.13 refines the guitar tuner, effects, looper, and recorder with AU + VST3 plugin target parity, mix-core DSP polish, and responsive SplitPane layout geometry.
+Plug your guitar into channel 3 or 4 on a multi-channel audio interface and inspect live input levels before shaping your guitar rack tone.
 
-- Adds Audio Unit (au-core) and VST3 plugin synchronization alongside standalone practice, jam-track backing playback, and phrase looping.
-- Refines playback-core and mix-core headroom, draggable SplitPane panel sizing, and unified toolbar ergonomics across 10 UI languages.
-- Updates native desktop installers and Store package identity to version 0.1.13.
+- Audio preferences now discover multi-channel external interfaces cleanly on PipeWire, PulseAudio, and ALSA without dropping busy device aliases, with pre-routing level meters and hot-unplug recovery.
+- Pick any mono Hi-Z input or stereo pair without restarting DSP output, then audition the five amp models, seven cabinet IRs, tuner, and phrase looper in the 23 free factory presets.
+
+For features and platform downloads, see the official [Practice Rack product page](https://hannes-software.com/practice-rack/).
