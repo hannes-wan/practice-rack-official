@@ -220,13 +220,13 @@ The standalone top deck puts a **free post-FX phrase looper** right beside the c
 
 <div id="downloads"></div>
 
-## Download Practice Rack 0.1.18
+## Download Practice Rack 0.1.19
 
 Practice Rack Community Edition is free to download and use.
 
-- **Linux x64 (AppImage)** [practice-rack-0.1.18-linux-x64.AppImage](https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.18/practice-rack-0.1.18-linux-x64.AppImage) · 37.8 MiB
-- **macOS universal** [practice-rack-0.1.18-macos-universal.dmg](https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.18/practice-rack-0.1.18-macos-universal.dmg) · 77.3 MiB
-- **Windows x64** [practice-rack-0.1.18-windows-x64-setup.exe](https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.18/practice-rack-0.1.18-windows-x64-setup.exe) · 44.9 MiB
+- **Linux x64 (AppImage)** [practice-rack-0.1.19-linux-x64.AppImage](https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.19/practice-rack-0.1.19-linux-x64.AppImage) · 37.9 MiB
+- **macOS universal** [practice-rack-0.1.19-macos-universal.dmg](https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.19/practice-rack-0.1.19-macos-universal.dmg) · 77.7 MiB
+- **Windows x64** [practice-rack-0.1.19-windows-x64-setup.exe](https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.19/practice-rack-0.1.19-windows-x64-setup.exe) · 45.0 MiB
 
 [SHA-256 checksums](SHA256SUMS) · [Installation help](https://hannes-software.com/practice-rack/download/)
 
