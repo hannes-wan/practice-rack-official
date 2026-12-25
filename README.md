@@ -13,13 +13,13 @@ Practice Rack combines a standalone amp sim, cabinet impulse responses, a chroma
 
 [Download Community Edition](https://hannes-software.com/practice-rack/download/) · [Watch demo](https://hannes-software.com/watch/practice-rack/) · [Product guide](https://hannes-software.com/practice-rack/) · [Help](https://hannes-software.com/practice-rack/help/) · [Report a bug](https://github.com/hannes-wan/practice-rack-official/issues/new?template=bug_report.yml)
 
-## Download Practice Rack 0.1.21
+## Download Practice Rack 0.1.22
 
 | Platform | Package | Use it when |
 | --- | --- | --- |
-| Linux x64 (APPIMAGE) | [practice-rack-0.1.21-linux-x64.AppImage](https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.21/practice-rack-0.1.21-linux-x64.AppImage) | Portable Linux desktop package |
-| macOS universal | [practice-rack-0.1.21-macos-universal.dmg](https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.21/practice-rack-0.1.21-macos-universal.dmg) | macOS disk image |
-| Windows x64 | [practice-rack-0.1.21-windows-x64-setup.exe](https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.21/practice-rack-0.1.21-windows-x64-setup.exe) | Guided Windows installer |
+| Linux x64 (APPIMAGE) | [practice-rack-0.1.22-linux-x64.AppImage](https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.22/practice-rack-0.1.22-linux-x64.AppImage) | Portable Linux desktop package |
+| macOS universal | [practice-rack-0.1.22-macos-universal.dmg](https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.22/practice-rack-0.1.22-macos-universal.dmg) | macOS disk image |
+| Windows x64 | [practice-rack-0.1.22-windows-x64-setup.exe](https://github.com/hannes-wan/practice-rack-official/releases/download/v0.1.22/practice-rack-0.1.22-windows-x64-setup.exe) | Guided Windows installer |
 
 Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/practice-rack/download/).
 
@@ -82,37 +82,37 @@ Optional licensed workflows are available for people who need the expanded featu
 
 ### Boost before overdrive
 
-![Boost before overdrive — Practice Rack](https://images.hannes-software.com/assets/practice-rack/screenshots/fader-boost-745f9656f0.webp)
+![Boost before overdrive — Practice Rack](https://images.hannes-software.com/assets/practice-rack/screenshots/fader-boost-cc19f4bee8.webp)
 
 Adjust Console Boost ahead of the drive and amp in the Liquid Solo Lead preset.
 
 ### Shape an amp tone
 
-![Shape an amp tone — Practice Rack](https://images.hannes-software.com/assets/practice-rack/screenshots/neural-amp-edafdd2235.webp)
+![Shape an amp tone — Practice Rack](https://images.hannes-software.com/assets/practice-rack/screenshots/neural-amp-6ae65538a0.webp)
 
 Choose an amp model and adjust gain and tone in Classic Plexi Crunch.
 
 ### Cabinet IR convolution
 
-![Cabinet IR convolution — Practice Rack](https://images.hannes-software.com/assets/practice-rack/screenshots/cabinet-ir-e9988eb81c.webp)
+![Cabinet IR convolution — Practice Rack](https://images.hannes-software.com/assets/practice-rack/screenshots/cabinet-ir-2c52a1d5c9.webp)
 
 Use a built-in cabinet response or load a WAV impulse response into the monitored chain.
 
 ### Air and sparkle on top
 
-![Air and sparkle on top — Practice Rack](https://images.hannes-software.com/assets/practice-rack/screenshots/exciter-7e321a9b91.webp)
+![Air and sparkle on top — Practice Rack](https://images.hannes-software.com/assets/practice-rack/screenshots/exciter-9891ae152b.webp)
 
 Harmonic shimmer above the fundamental so single notes cut without adding volume.
 
 ### Live rack overview
 
-![Live rack overview — Practice Rack](https://images.hannes-software.com/assets/practice-rack/screenshots/workbench-overview-53d8ad3054.webp)
+![Live rack overview — Practice Rack](https://images.hannes-software.com/assets/practice-rack/screenshots/workbench-overview-0da8b3c602.webp)
 
 Input monitoring, rack state, meters, tuner, and looper controls.
 
 ### Delay and reverb in one rack
 
-![Delay and reverb in one rack — Practice Rack](https://images.hannes-software.com/assets/practice-rack/screenshots/signal-chain-session-248ceecda9.webp)
+![Delay and reverb in one rack — Practice Rack](https://images.hannes-software.com/assets/practice-rack/screenshots/signal-chain-session-cff5e7a667.webp)
 
 Browse the modules beside the delay and reverb controls in Ambient Shimmer Wash.
 
